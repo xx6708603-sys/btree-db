@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+
+# Test / coverage artifacts
+.coverage
+htmlcov/
+
+# Local database files produced by demos and experiments
+*.db
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store

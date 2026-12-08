@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "btree-db"
+version = "1.0.0"
+description = "A persistent B+ tree key/value store with fixed-size pages, range scans, and transactions — pure Python, zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "btree-db contributors" }]
+keywords = ["b-tree", "b-plus-tree", "database", "storage-engine", "key-value"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Database",
+    "Topic :: Database :: Database Engines/Servers",
+]
+
+[project.urls]
+Homepage = "https://github.com/example/btree-db"
+
+[tool.setuptools.packages.find]
+where = ["src"]
